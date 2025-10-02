@@ -1,0 +1,53 @@
+/* Fundo azul */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #87CEEB; /* azul igual da foto */
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Caixinha branca centralizada */
+  .caixa {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 350px;
+  }
+  
+  /* Campo de entrada */
+  input {
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+  }
+  
+  /* Botão roxo */
+  button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #6C63FF; /* roxo igual da foto */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #5548d8;
+  }
+  
+  /* Texto do resultado */
+  #resultado {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+  
